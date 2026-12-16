@@ -10,7 +10,7 @@
     "express-formidable": "^1.2.0",
     "helmet": "^3.16.0",
     "jsonwebtoken": "^9.0.0",
-    "moment": "^2.29.4",
+    "moment": "^2.31.0",
     "mongoose": "^8.24.10",
     "multer": "^1.4.1"
   },
